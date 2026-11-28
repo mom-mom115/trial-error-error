@@ -1,5 +1,10 @@
 {
-  "news": [],
+  "news": [
+    {
+      "date": "2026-11-28",
+      "title": "テスト"
+    }
+  ],
   "works": [],
   "links": [],
   "about": "Trial & Error Error"
